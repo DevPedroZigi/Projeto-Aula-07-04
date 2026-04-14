@@ -1,0 +1,52 @@
+/*É UMA PSEUDO-CLASSE DO CSS , VARIAVEIS GLOBAIS */
+:root{
+    --color-primary:purple;
+    --bg-dark:#141414;
+    --card-bg:#1f1f1f;
+    --text-color:#fff;
+    --btn-color:#00ff88;
+}
+/*SELETOR UNIVERSAL*/
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body{
+    background: var(--bg-dark);
+    color:var(--text-color);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%; /*20px topo/baixo  e 5% esquerda/direita*/
+    background: rgba(0,0,0,0.8);
+}
+ 
+.logo{
+    font-weight: 700;
+}
+.logo span{
+    color:var(--color-primary);
+    padding: 10px;
+}
+ 
+nav ul{
+    display: flex;
+    list-style: none;
+   
+}
+nav ul li{
+    padding: 10px;
+}
+nav ul li a{
+    text-decoration: none;
+    color:var(--text-color);
+}
+ 
+nav ul li a:hover{
+    color:var(--btn-color);
+    text-transform: uppercase;
+}
