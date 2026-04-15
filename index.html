@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- CSS EXTERNO -->
-     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="./src/css/estilo.css">
     <title>Loja Gamer</title>
- 
+
 </head>
 <body>
- 
+
     <header>
         <h1 class="logo">LOJA<span>GAMER</span></h1>
         <nav>
@@ -17,34 +17,69 @@
                 <li><a href="#">Home</a></li>
                 <li><a href="#">Jogos</a></li>
                 <li><a href="#">Contato</a></li>
+                <li><button id="theme">M</button></li>
             </ul>
         </nav>
         <div class="carrinho">
-            <span  id="carrinho-contador">Itens: 0</span>
+            <span  id="carrinho-contador"><a  href="./src/pages/pagamento.html">Items: 0</a></span>
         </div>
     </header>
+
+    <section class="slider">
+        <article class="slides">
+            <div class="slide active">
+                <img src="./src/assets/Imagem1.jpg" alt="Mário">
+            </div>
+             <div class="slide">
+                <img src="./src/assets/Imagem2.jpg" alt="Sonic">
+            </div>
+                <div class="slide">
+                <img src="./src/assets/Imagem3.jpg" alt="Metal">
+            </div>
+        </article>
+    </section>
+    
     <main id="container">
         <h2>Jogos em Destaques</h2>
         <section class="card">
-            <div clas="game-card">
-                <img src="" alt="Mario Bros">
+            <div class="game-card">
+                <img src="./src/assets/Imagem1.jpg" alt="Mario Bros">
                 <article class="card-content">
                     <h3>Mário Bros</h3>
                     <p class="preco">R$ 250,00</p>
-                    <button class="btn-comprar">Comprar</button>
- 
+                    <button class="btn-comprar" onclick="adicionarCarrinho('Mário Bros')" >Comprar</button>
+
                 </article>
             </div>
- 
+             <div class="game-card">
+                <img src="./src/assets/Imagem1.jpg" alt="Sonic">
+                <article class="card-content">
+                    <h3>Sonic</h3>
+                    <p class="preco">R$ 150,00</p>
+                    <button class="btn-comprar" onclick="adicionarCarrinho('Sonic')">Comprar</button>
+
+                </article>
+            </div>
+             <div class="game-card">
+                <img src="./src/assets/Imagem1.jpg" alt="Metal Slug">
+                <article class="card-content">
+                    <h3>Metal Slug</h3>
+                    <p class="preco">R$ 350,00</p>
+                    <button class="btn-comprar" onclick="adicionarCarrinho('Metal Slug')">Comprar</button>
+
+                </article>
+            </div>
+
         </section>
- 
- 
+
+
     </main>
     <footer>
         <p>&copy; 2026 - Direitos Reservados</p>
     </footer>
- 
- 
-   
+
+
+    <!-- JS EXTERNO -->
+     <script src="./src/js/script.js"></script>
 </body>
 </html>
